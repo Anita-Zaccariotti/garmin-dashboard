@@ -12,7 +12,7 @@
   "_cycle_note_options": "regular or irregular (for example with an IUD or other contraception): changes how the cycle view explains itself",
 
   "theme": "matcha",
-  "_theme_options": "matcha (cream, green, pink), ocean (teal, coral), graphite (blue, orange), night (dark)",
+  "_theme_options": "matcha (cream, green, pink), ocean (teal, coral), graphite (blue, orange), mono (black, white, grey), night (dark)",
 
   "colors": {},
   "_colors_help": "Override any theme color, e.g. {\"primary\": \"#2F6F4F\", \"accent\": \"#C2185B\"}. Keys: bg, surface, ink, primary, primaryDark, primaryLight, accent, accentLight, gold, seq (5 colors), accentRamp (5 colors)...",

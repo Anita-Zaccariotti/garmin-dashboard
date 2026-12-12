@@ -92,7 +92,7 @@ cp config.example.json config.json
 | `sex` | `female`, `male` | `female` mostra a visão Ciclo e baixa os dados de ciclo. `male` esconde, não baixa e usa o masculino em português e espanhol. |
 | `cycle_view` | `true`, `false` | Desliga a visão Ciclo mesmo com `female`. |
 | `cycle_note` | `regular`, `irregular` | `irregular` (por exemplo com DIU ou outro contraceptivo) muda como a visão Ciclo explica a análise. |
-| `theme` | `matcha`, `ocean`, `graphite`, `night` | Tema de cores. `night` é escuro. |
+| `theme` | `matcha`, `ocean`, `graphite`, `mono`, `night` | Tema de cores. `mono` é preto, branco e cinza; `night` é escuro. |
 | `colors` | `{"primary": "#2F6F4F", ...}` | Troca qualquer cor do tema. |
 | `fonts` | `{"display": "Fraunces", "body": "DM Sans"}` | Qualquer família do [Google Fonts](https://fonts.google.com). |
 | `views` | `["summary", "discoveries", "running", "year", "cycle"]` | Quais visões aparecem e em que ordem. A primeira abre por padrão. |

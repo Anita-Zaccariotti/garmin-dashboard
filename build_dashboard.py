@@ -67,6 +67,15 @@ THEMES = {
         "seq": ["#E6ECF4", "#BCCBE0", "#8BA6C8", "#5B7EA8", "#283C57"],
         "accentRamp": ["#FAE0D0", "#F3BB98", "#EA9563", "#D3703A", "#A9531F"],
     },
+    "mono": {
+        "dark": False, "bg": "#F2F2F2", "bg2": "#F7F7F7", "surface": "#FFFFFF", "ink": "#111111", "ink2": "#5E5E5E",
+        "ink3": "#999999", "line": "#E2E2E2", "grid": "#EBEBEB",
+        "primary": "#1A1A1A", "primaryDark": "#000000", "primaryLight": "#E8E8E8", "primaryLight2": "#BDBDBD",
+        "accent": "#6E6E6E", "accentLight": "#ECECEC", "accentDark": "#2E2E2E", "accentText": "#555555", "accentSoft": "#BFBFBF",
+        "gold": "#8C8C8C", "goldDark": "#3A3A3A", "goldLight": "#D2D2D2", "neutral": "#CCCCCC",
+        "seq": ["#EEEEEE", "#C9C9C9", "#999999", "#5C5C5C", "#1A1A1A"],
+        "accentRamp": ["#E6E6E6", "#C2C2C2", "#949494", "#5E5E5E", "#262626"],
+    },
     "night": {
         "dark": True, "bg": "#15171C", "bg2": "#1A1D23", "surface": "#1F2228", "ink": "#ECEAE6", "ink2": "#A6A39D",
         "ink3": "#77756F", "line": "#2C3038", "grid": "#2A2D34",

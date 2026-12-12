@@ -96,7 +96,7 @@ cp config.example.json config.json
 | `sex` | `female`, `male` | `female` shows the Cycle view and downloads cycle data. `male` hides it, skips the cycle download and uses masculine wording in Portuguese and Spanish. |
 | `cycle_view` | `true`, `false` | Turn the Cycle view off even when `sex` is `female`. |
 | `cycle_note` | `regular`, `irregular` | `irregular` (for example with an IUD or other contraception) changes how the Cycle view explains its analysis. |
-| `theme` | `matcha`, `ocean`, `graphite`, `night` | Color theme. `night` is dark. |
+| `theme` | `matcha`, `ocean`, `graphite`, `mono`, `night` | Color theme. `mono` is black, white and grey; `night` is dark. |
 | `colors` | `{"primary": "#2F6F4F", ...}` | Change any color of the theme. |
 | `fonts` | `{"display": "Fraunces", "body": "DM Sans"}` | Any [Google Fonts](https://fonts.google.com) family. |
 | `views` | `["summary", "discoveries", "running", "year", "cycle"]` | Which views appear and in what order. The first one opens by default. |
