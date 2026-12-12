@@ -1,0 +1,6 @@
+garminconnect>=0.3.22
+# only for the analysis notebook:
+pandas
+matplotlib
+jupyterlab
+ipykernel

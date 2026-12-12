@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Your personal data: never commit these
+*.db
+dashboard.html
+dashboard-demo.html
+config.json
+cycle_log.json
+old/
+
+# System
+.DS_Store

@@ -1,0 +1,31 @@
+{
+  "_help": "Copy this file to config.json and change what you like. config.json stays on your computer.",
+
+  "language": "en",
+  "_language_options": "en, pt-BR, es",
+
+  "sex": "female",
+  "_sex_options": "female shows the menstrual cycle view (data from Garmin Connect's cycle tracking); male hides it and adapts the wording",
+
+  "cycle_view": true,
+  "cycle_note": "regular",
+  "_cycle_note_options": "regular or irregular (for example with an IUD or other contraception): changes how the cycle view explains itself",
+
+  "theme": "matcha",
+  "_theme_options": "matcha (cream, green, pink), ocean (teal, coral), graphite (blue, orange), night (dark)",
+
+  "colors": {},
+  "_colors_help": "Override any theme color, e.g. {\"primary\": \"#2F6F4F\", \"accent\": \"#C2185B\"}. Keys: bg, surface, ink, primary, primaryDark, primaryLight, accent, accentLight, gold, seq (5 colors), accentRamp (5 colors)...",
+
+  "fonts": {"display": "Fraunces", "body": "DM Sans"},
+  "_fonts_help": "Any Google Fonts family names",
+
+  "views": ["summary", "discoveries", "running", "year", "cycle"],
+  "_views_help": "Remove a view to hide it, reorder to change the menu. The first one opens by default.",
+
+  "default_period": 30,
+  "_default_period_options": "7, 30, 90 or 365 days",
+
+  "title": null,
+  "_title_help": "Custom title for the sidebar, e.g. \"Ana's training\". null keeps the default."
+}
