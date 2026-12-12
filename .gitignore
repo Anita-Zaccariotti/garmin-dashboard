@@ -6,7 +6,7 @@ __pycache__/
 # Your personal data: never commit these
 *.db
 dashboard.html
-dashboard-demo.html
+dashboard-*.html
 config.json
 cycle_log.json
 old/

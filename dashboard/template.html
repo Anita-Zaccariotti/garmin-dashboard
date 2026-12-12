@@ -258,7 +258,7 @@ const C={p:TH.primary,pd:TH.primaryDark,pl:TH.primaryLight,pl2:TH.primaryLight2,
 const STAGES=[["deep","stage_deep",C.pd],["rem","stage_rem",C.a],["light","stage_light",C.pl2],["awake","stage_awake",C.n]];
 
 // ================= i18n =================
-function t(k,v={}){let s=I[k];if(s==null){console.warn("missing text:",k);return k}
+function t(k,v={}){let s=(v.n===1&&I[k+"_1"]!=null)?I[k+"_1"]:I[k];if(s==null){console.warn("missing text:",k);return k}
   s=s.replace(/\[\[([^|\]]*)\|([^\]]*)\]\]/g,(_,f,m)=>S.sex==="male"?m:f);
   return s.replace(/\{(\w+)\}/g,(_,x)=>v[x]!=null?v[x]:"")}
 document.documentElement.lang=S.lang;document.title=S.title||t("page_title");
