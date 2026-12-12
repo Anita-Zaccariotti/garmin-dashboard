@@ -34,7 +34,7 @@ Pasa el ratón por cualquier gráfico para ver los detalles. Cada gráfico expli
 ### 1. Descarga el proyecto e instálalo
 
 ```bash
-git clone https://github.com/<tu-usuario>/garmin-dashboard.git
+git clone https://github.com/Anita-Zaccariotti/garmin-dashboard.git
 cd garmin-dashboard
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt

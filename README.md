@@ -38,7 +38,7 @@ Hover over any chart to see the details. Every chart explains how to read it.
 ### 1. Download the project and install it
 
 ```bash
-git clone https://github.com/<your-user>/garmin-dashboard.git
+git clone https://github.com/Anita-Zaccariotti/garmin-dashboard.git
 cd garmin-dashboard
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
